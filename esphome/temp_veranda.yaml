@@ -100,3 +100,5 @@ binary_sensor:
       sorting_group_id: group_veranda
       sorting_weight: 30
     device_class: motion
+    filters:
+      - delayed_off: 2min
